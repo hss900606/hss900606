@@ -68,7 +68,7 @@
 
 ## 🔄 How I build
 
-[![기계설계와 해석을 반복하고, 기구와 PCB의 배치 및 소프트웨어 제어를 연결해 시제품으로 통합한 뒤 검증·개선하는 작업 흐름](assets/workflow-isometric.png)](assets/workflow-isometric.png)
+[![문제 정의, 설계와 해석, 시제품 통합, 시험과 검증으로 이어지고 시험 결과가 다시 설계와 해석으로 돌아가는 작업 흐름](assets/how-i-build.svg)](assets/how-i-build.svg)
 
 <sub>여러 프로젝트의 경험을 연결한 개념도입니다. 이미지를 누르면 크게 볼 수 있습니다.</sub>
 
