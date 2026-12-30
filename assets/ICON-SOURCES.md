@@ -1,6 +1,6 @@
 # Icon sources
 
-Icons identify tools used; product names and marks belong to their respective owners. Cards add a shared background and label. Original product or vendor marks are used throughout; there are no custom letter placeholders. LS-DYNA and SOLIDWORKS use legacy product artwork; Fluent uses its official gray UI symbol. The OpenAI mark identifies Codex, and the official Enventive portal mark identifies Enventive. Artwork does not imply a currently installed version.
+Icons identify tools used; product names and marks belong to their respective owners. Cards add a shared background and label. Original product or vendor marks are used throughout; there are no custom letter placeholders. LS-DYNA and SOLIDWORKS use legacy product artwork; Fluent uses its official gray UI symbol. The OpenAI mark identifies Codex, and the official Enventive portal mark identifies Enventive. The Espressif mark identifies ESP32. Artwork does not imply a currently installed version.
 
 | Tool | Artwork | Source |
 |---|---|---|
@@ -16,30 +16,25 @@ Icons identify tools used; product names and marks belong to their respective ow
 | MATLAB | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Matlab-Dark.svg |
 | Enventive | Vendor mark | https://enventive.academy/wp-content/uploads/2022/03/Favicon.png |
 | TypeScript | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg |
-| JavaScript | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg |
-| Kotlin | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kotlin-Dark.svg |
 | C++ | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg |
 | Python | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg |
 | Cursor | Product/library artwork | https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg |
 | Codex | Vendor mark | https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg |
-| Android Studio | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AndroidStudio-Dark.svg |
 | Git | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg |
 | KiCad | Official KiCad website app icon; KiCad project, CC BY 3.0 or later / GPL 3.0 or later (https://www.kicad.org/about/licenses/) | https://www.kicad.org/apple-touch-icon-180x180.png |
 | Figma | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg |
 | React | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg |
 | Next.js | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg |
-| Node.js | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg |
 | NestJS | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NestJS-Dark.svg |
-| CSS | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg |
-| Tailwind CSS | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TailwindCSS-Dark.svg |
-| Storybook | Product/library artwork | https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/storybook.svg |
 | PostgreSQL | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg |
-| SQLite | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/SQLite.svg |
 | Prisma | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Prisma.svg |
-| Cloudflare | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Dark.svg |
 | Docker | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg |
-| Jenkins | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Jenkins-Dark.svg |
 | GitHub Actions | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg |
+| CalculiX | Avatar of the official CalculiX GitHub organization | https://avatars.githubusercontent.com/u/60892610 |
+| SOLIDWORKS Flow Simulation | SOLIDWORKS cube reused; the add-in is identified by its label | Same source as SOLIDWORKS |
+| C# | Product/library artwork | https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg |
+| ESP32 | Espressif vendor mark (Simple Icons) | https://cdn.simpleicons.org/espressif |
+| Claude | Product/library artwork | https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg |
 
 ## Library licenses
 
